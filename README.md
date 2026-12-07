@@ -22,7 +22,7 @@ Currently building AI-powered software engineering infrastructure with multi-age
 
 | Experience | Details |
 |---|---|
-| Software Engineering | 10 years |
+| Software Engineering | 10+ years |
 | Mobile Development | 6+ years |
 | Enterprise Mobile Applications | 6 applications at Innovance |
 | Mobile Product Delivery | 10+ applications across 6 industries at Arpeta |

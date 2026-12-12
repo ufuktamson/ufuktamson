@@ -144,20 +144,6 @@ A mobile-first social discovery and community platform.
 
 ---
 
-## Career Highlights
-
-| Experience | Details |
-|---|---|
-| Software Engineering | 10+ years |
-| Mobile Development | 6+ years |
-| Enterprise Mobile Applications | 6 applications at Innovance |
-| Mobile Product Delivery | 10+ applications across 6 industries at Arpeta |
-| Cross-Functional Teams | 3–15 team members |
-| Education | Bachelor's Degree in Computer Engineering |
-| Open Source | Creator and maintainer of Tamson Starter Kits |
-
----
-
 ## Technology Stack
 
 ### Mobile & Frontend
@@ -261,40 +247,6 @@ A mobile-first social discovery and community platform.
 
 ---
 
-## Professional Experience
-
-### Senior Software Developer — Innovance Consultancy
-
-`September 2023 – September 2026`
-
-Contributed to six mobile applications, including two outsourced client projects and four internal applications.
-
-- Delivered enterprise banking and digital payment features, including money transfers, FAST, QR transactions, and Request-to-Pay.
-- Migrated legacy state management from Redux and RTK Query to Zustand and TanStack Query.
-- Developed end-to-end back-office interfaces using Next.js and TypeScript.
-- Implemented KYC, onboarding, and white-label wallet features.
-- Owned API integrations, testing, releases, and production support.
-- Reviewed code and mentored developers in cross-functional teams.
-
-### Co-Founder & Mobile Application Developer — Arpeta
-
-`January 2020 – July 2023`
-
-- Delivered 10+ mobile applications across six industries.
-- Managed product development from architecture to App Store and Google Play releases.
-- Translated business requirements into maintainable technical solutions.
-- Managed application maintenance, releases, and developer mentoring.
-
-### Software Specialist — Tosyalı Holding
-
-`December 2016 – December 2019`
-
-- Developed enterprise SAP ABAP solutions for FI/SD.
-- Built enterprise integrations and administered BizTalk Server.
-- Worked with C# and .NET technologies.
-
----
-
 ## Engineering Expertise
 
 | Domain | Focus Areas |
@@ -326,17 +278,6 @@ Contributed to six mobile applications, including two outsourced client projects
 - Human accountability in autonomous systems
 - End-to-end product ownership
 - Developer experience and maintainable documentation
-
----
-
-## Education & Certifications
-
-**Bachelor's Degree in Computer Engineering**
-
-Çukurova University · 2011–2016
-
-- ISO/IEC 27001:2013 — Information Security Management System (SGS)
-- ISO 9001:2015 — Quality Management System Standard (TÜV Rheinland Turkey)
 
 ---
 
